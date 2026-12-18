@@ -7,6 +7,8 @@ module.exports = defineConfig({
   e2e: {
     baseUrl: "https://paciente-staging.lacreisaude.com.br/",
     specPattern: "cypress/e2e/features/**/*.feature",
+    viewportWidth: 1280,
+    viewportHeight: 720,
     async setupNodeEvents(on, config) {
       await addCucumberPreprocessorPlugin(on, config);
       on(
