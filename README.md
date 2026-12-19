@@ -1,14 +1,31 @@
-# Desafio QA – Lacrei Saúde
+# Desafio Técnico QA — Lacrei Saúde
 
-Automação de testes E2E utilizando **Cypress** e **Cucumber (BDD)** para o fluxo de acesso e cadastro de paciente no ambiente de staging da Lacrei Saúde.
+Repositório com a automação de testes E2E (Desktop e Mobile) e links para a documentação completa de QA do desafio técnico da **Lacrei Saúde**.
 
-## Tecnologias utilizadas
-- Node.js
-- Cypress
-- `@badeball/cypress-cucumber-preprocessor`
-- `@bahmutov/cypress-esbuild-preprocessor`
+- **Ambiente testado (Staging):** `https://paciente-staging.lacreisaude.com.br/`
+- **Documentação completa no Notion (evidências, bugs, desempenho e acessibilidade):** [LINK_DO_NOTION]
 
-## Como executar o projeto
-1. Instale as dependências:
-   ```bash
-   npm install
+---
+
+## Tecnologias Utilizadas
+
+- **Cypress** + **Cucumber (BDD)** com **esbuild**
+- **GitHub Actions** (CI/CD)
+- **Google Chrome DevTools** & **Lighthouse** (Desempenho e Acessibilidade)
+- **Narrador do Windows 11** (Leitor de tela)
+
+---
+
+## Estrutura do Projeto
+
+```text
+.
+├── .github/workflows/cypress.yml   # Pipeline de CI/CD
+├── cypress/
+│   ├── e2e/                        # Features (Gherkin) Desktop e Mobile
+│   ├── support/step_definitions/   # Steps do Cucumber
+│   └── support/                    # Comandos e configurações
+├── cypress.config.js
+├── cypress.env.example.json        # Exemplo de variáveis de ambiente
+├── package.json
+└── README.md
