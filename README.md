@@ -3,7 +3,7 @@
 Repositório com a automação de testes E2E (Desktop e Mobile) e links para a documentação completa de QA do desafio técnico da **Lacrei Saúde**.
 
 - **Ambiente testado (Staging):** `https://paciente-staging.lacreisaude.com.br/`
-- **Documentação completa no Notion (evidências, bugs, desempenho e acessibilidade):** [LINK_DO_NOTION]
+- **Documentação completa no Notion (evidências, bugs, desempenho e acessibilidade):** link:https://app.notion.com/p/ZProjeto-de-QA-Desafio-Lacrei-Sa-de-2881f1dddea88390a9e2814a317eae48?source=copy_link
 
 ---
 
